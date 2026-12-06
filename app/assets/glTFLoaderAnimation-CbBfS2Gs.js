@@ -1,1 +1,0 @@
-export{a as AnimationPropertyInfo,o as TransformNodeAnimationPropertyInfo,s as WeightAnimationPropertyInfo,c as getQuaternion,l as getVector3,u as getWeights}from"./index.babylonjs-CFK8u5Jm.js";
