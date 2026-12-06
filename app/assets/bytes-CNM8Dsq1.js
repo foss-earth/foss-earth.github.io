@@ -1,0 +1,1 @@
+var e=1048576;function t(e,t){return Math.floor(Math.log2(Math.max(1,e,t)))+1}function n(e,n,r=t(e,n),i=1){let a=0;for(let t=0;t<r;t++)a+=Math.max(1,e>>t)*Math.max(1,n>>t);return 4*a*i}export{n,e as t};
