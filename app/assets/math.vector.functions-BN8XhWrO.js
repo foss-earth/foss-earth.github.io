@@ -1,0 +1,1 @@
+function e(e,t){return e.x*t.x+e.y*t.y+e.z*t.z}function t(e,t){let n=t.x-e.x,r=t.y-e.y,i=t.z-e.z;return n*n+r*r+i*i}function n(e,n){return Math.sqrt(t(e,n))}function r(e,t,n){return n.x=e.x-t.x,n.y=e.y-t.y,n.z=e.z-t.z,n}function i(e,t){return t.x=e.x,t.y=e.y,t.z=e.z,t}function a(e,t){return e.x*t.x+e.y*t.y+e.z*t.z+e.w*t.w}export{r as a,e as i,n,a as o,t as r,i as t};
