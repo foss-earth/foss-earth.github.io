@@ -1,1 +1,0 @@
-export{i as OpenPBRMaterialLoadingAdapter}from"./index.babylonjs-Cb68T1Pi.js";

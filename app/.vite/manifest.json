@@ -1,4 +1,20 @@
 {
+  "../../g-ai/tabs-ui/assets/fonts/AtkinsonHyperlegible-Bold.woff2": {
+    "file": "assets/AtkinsonHyperlegible-Bold-CtVlnhDi.woff2",
+    "src": "../../g-ai/tabs-ui/assets/fonts/AtkinsonHyperlegible-Bold.woff2"
+  },
+  "../../g-ai/tabs-ui/assets/fonts/AtkinsonHyperlegible-BoldItalic.woff2": {
+    "file": "assets/AtkinsonHyperlegible-BoldItalic-DuBDhkhd.woff2",
+    "src": "../../g-ai/tabs-ui/assets/fonts/AtkinsonHyperlegible-BoldItalic.woff2"
+  },
+  "../../g-ai/tabs-ui/assets/fonts/AtkinsonHyperlegible-Italic.woff2": {
+    "file": "assets/AtkinsonHyperlegible-Italic-DlTlrXTg.woff2",
+    "src": "../../g-ai/tabs-ui/assets/fonts/AtkinsonHyperlegible-Italic.woff2"
+  },
+  "../../g-ai/tabs-ui/assets/fonts/AtkinsonHyperlegible-Regular.woff2": {
+    "file": "assets/AtkinsonHyperlegible-Regular-1_ta03dY.woff2",
+    "src": "../../g-ai/tabs-ui/assets/fonts/AtkinsonHyperlegible-Regular.woff2"
+  },
   "_LoaderBase-ATuDWTDB-Dma9wrKU.js": {
     "file": "assets/LoaderBase-ATuDWTDB-Dma9wrKU.js",
     "name": "LoaderBase-ATuDWTDB"
@@ -19,15 +35,15 @@
       "_webRequest-dqz0dHXK.js"
     ]
   },
-  "_abstractEngine.cubeTexture-Dqi-XxoY.js": {
-    "file": "assets/abstractEngine.cubeTexture-Dqi-XxoY.js",
+  "_abstractEngine.cubeTexture-Bp-eN5eV.js": {
+    "file": "assets/abstractEngine.cubeTexture-Bp-eN5eV.js",
     "name": "abstractEngine.cubeTexture",
     "imports": [
       "_logger-CuBYPcDK.js",
       "_tools-Dn6DBqCZ.js",
       "_tools.functions-Bf64XVYQ.js",
       "_guid-BXdVC_j_.js",
-      "_textureTools-B5hYYZEB.js"
+      "_textureTools-Cpg6NDNb.js"
     ]
   },
   "_abstractSoundInstance-D-nFsAP0.js": {
@@ -76,28 +92,38 @@
       "_babylon-shaders-static-B5ITpmlb.js"
     ]
   },
-  "_baseTexture.polynomial-DFbhb87H.js": {
-    "file": "assets/baseTexture.polynomial-DFbhb87H.js",
+  "_baseTexture.polynomial-CILCzij2.js": {
+    "file": "assets/baseTexture.polynomial-CILCzij2.js",
     "name": "baseTexture.polynomial",
     "imports": [
       "_preload-helper-yvApXQsr.js",
       "_texture-BFawUibc.js",
-      "_textureTools-B5hYYZEB.js",
-      "_cubemapToSphericalPolynomial-BZ6ftHKh.js"
+      "_textureTools-Cpg6NDNb.js",
+      "_cubemapToSphericalPolynomial-BH11Z8E0.js"
     ],
     "dynamicImports": [
       "_babylon-shaders-wgsl-Dn2J_dLO.js",
       "_babylon-shaders-glsl-CmJpXwhk.js"
     ]
   },
-  "_browser-CdN9uobW.js": {
-    "file": "assets/browser-CdN9uobW.js",
+  "_browser-Dga0ON5S.js": {
+    "file": "assets/browser-Dga0ON5S.js",
     "name": "browser"
   },
-  "_buffer-BqCC0thD.js": {
-    "file": "assets/buffer-BqCC0thD.js",
+  "_buffer-Co66ag14.js": {
+    "file": "assets/buffer-Co66ag14.js",
     "name": "buffer",
     "imports": [
+      "_logger-CuBYPcDK.js",
+      "_tools-Dn6DBqCZ.js",
+      "_dataBuffer-C-wqV4qF.js"
+    ]
+  },
+  "_buffer-DidayXrd.js": {
+    "file": "assets/buffer-DidayXrd.js",
+    "name": "buffer",
+    "imports": [
+      "_preload-helper-yvApXQsr.js",
       "_observable-BmPG9gPP.js",
       "_math.vector-cXUysvte.js",
       "_engineStore-DYzBhiRl.js",
@@ -107,9 +133,8 @@
       "_node-ByNcla8-.js",
       "_tools.functions-Bf64XVYQ.js",
       "_buffer-Co66ag14.js",
-      "_mesh-nharsQo9.js",
+      "_mesh-B5K4LLhL.js",
       "_math.axis-BC8rv4_x.js",
-      "_preload-helper-yvApXQsr.js",
       "_spatialWebAudioUpdaterComponent-DwwURXSX.js",
       "_abstractAudioNode-C2TJZxQY.js"
     ],
@@ -121,15 +146,6 @@
       "_webAudioStreamingSound-DYgvPJFz.js"
     ]
   },
-  "_buffer-Co66ag14.js": {
-    "file": "assets/buffer-Co66ag14.js",
-    "name": "buffer",
-    "imports": [
-      "_logger-CuBYPcDK.js",
-      "_tools-Dn6DBqCZ.js",
-      "_dataBuffer-C-wqV4qF.js"
-    ]
-  },
   "_bytes-CNM8Dsq1.js": {
     "file": "assets/bytes-CNM8Dsq1.js",
     "name": "bytes"
@@ -138,18 +154,14 @@
     "file": "assets/cameraMath-C7akZyHP.js",
     "name": "cameraMath"
   },
-  "_constants-CyZt4oGm.js": {
-    "file": "assets/constants-CyZt4oGm.js",
-    "name": "constants"
-  },
-  "_cubemapToSphericalPolynomial-BZ6ftHKh.js": {
-    "file": "assets/cubemapToSphericalPolynomial-BZ6ftHKh.js",
+  "_cubemapToSphericalPolynomial-BH11Z8E0.js": {
+    "file": "assets/cubemapToSphericalPolynomial-BH11Z8E0.js",
     "name": "cubemapToSphericalPolynomial",
     "imports": [
       "_math.vector-cXUysvte.js",
       "_math.scalar.functions-lnL7TJ7T.js",
       "_math.color-Ccaij935.js",
-      "_textureTools-B5hYYZEB.js"
+      "_textureTools-Cpg6NDNb.js"
     ]
   },
   "_dataBuffer-C-wqV4qF.js": {
@@ -164,44 +176,36 @@
     "file": "assets/devTools-DmD3AOL3.js",
     "name": "devTools"
   },
-  "_drawWrapper-BLiiWji8.js": {
-    "file": "assets/drawWrapper-BLiiWji8.js",
-    "name": "drawWrapper",
-    "imports": [
-      "_tools.functions-Bf64XVYQ.js"
-    ]
-  },
   "_drawWrapper.functions-t22iQNzU.js": {
     "file": "assets/drawWrapper.functions-t22iQNzU.js",
     "name": "drawWrapper.functions"
   },
-  "_dumpTools-BbW24IE6.js": {
-    "file": "assets/dumpTools-BbW24IE6.js",
+  "_dumpTools-Nfcu5uxp.js": {
+    "file": "assets/dumpTools-Nfcu5uxp.js",
     "name": "dumpTools",
     "imports": [
       "_rolldown-runtime-hePW80VL.js",
+      "_preload-helper-yvApXQsr.js",
       "_engineStore-DYzBhiRl.js",
       "_math.scalar.functions-lnL7TJ7T.js",
       "_logger-CuBYPcDK.js",
       "_tools-Dn6DBqCZ.js",
       "_decorators-BOtej2xA.js",
-      "_preload-helper-yvApXQsr.js",
-      "_effectRenderer-hF3TTNmP.js"
+      "_effectRenderer-jsQImlJ-.js"
     ],
     "dynamicImports": [
       "_thinEngine-DYkgvbIo.js",
       "_babylon-shaders-glsl-CmJpXwhk.js"
     ]
   },
-  "_effectRenderer-hF3TTNmP.js": {
-    "file": "assets/effectRenderer-hF3TTNmP.js",
+  "_effectRenderer-jsQImlJ-.js": {
+    "file": "assets/effectRenderer-jsQImlJ-.js",
     "name": "effectRenderer",
     "imports": [
       "_observable-BmPG9gPP.js",
       "_tools.functions-Bf64XVYQ.js",
       "_buffer-Co66ag14.js",
-      "_drawWrapper-BLiiWji8.js",
-      "_math.viewport-Cp0w6PSE.js",
+      "_math.viewport-1s33kfOs.js",
       "_babylon-shaders-static-B5ITpmlb.js"
     ]
   },
@@ -212,21 +216,21 @@
       "_observable-BmPG9gPP.js"
     ]
   },
-  "_environmentTextureTools-yewcQXSm.js": {
-    "file": "assets/environmentTextureTools-yewcQXSm.js",
+  "_environmentTextureTools-CsnYGaIa.js": {
+    "file": "assets/environmentTextureTools-CsnYGaIa.js",
     "name": "environmentTextureTools",
     "imports": [
+      "_preload-helper-yvApXQsr.js",
       "_scene-Bs7C7frO.js",
       "_math.vector-cXUysvte.js",
       "_math.scalar.functions-lnL7TJ7T.js",
       "_logger-CuBYPcDK.js",
       "_tools-Dn6DBqCZ.js",
       "_tools.functions-Bf64XVYQ.js",
-      "_preload-helper-yvApXQsr.js",
       "_texture-BFawUibc.js",
-      "_textureTools-B5hYYZEB.js",
-      "_baseTexture.polynomial-DFbhb87H.js",
-      "_dumpTools-BbW24IE6.js"
+      "_textureTools-Cpg6NDNb.js",
+      "_baseTexture.polynomial-CILCzij2.js",
+      "_dumpTools-Nfcu5uxp.js"
     ],
     "dynamicImports": [
       "_babylon-shaders-wgsl-Dn2J_dLO.js",
@@ -305,21 +309,6 @@
       "_flowGraphCachedOperationBlock-Dpp_f2zg.js"
     ]
   },
-  "_freeCamera-BKOHbMqA.js": {
-    "file": "assets/freeCamera-BKOHbMqA.js",
-    "name": "freeCamera",
-    "imports": [
-      "_scene-Bs7C7frO.js",
-      "_observable-BmPG9gPP.js",
-      "_math.vector-cXUysvte.js",
-      "_typeStore-Cu_sj2zM.js",
-      "_tools-Dn6DBqCZ.js",
-      "_decorators-BOtej2xA.js",
-      "_tools.functions-Bf64XVYQ.js",
-      "_pointerEvents-eWS9Fuue.js",
-      "_buffer-BqCC0thD.js"
-    ]
-  },
   "_guid-BXdVC_j_.js": {
     "file": "assets/guid-BXdVC_j_.js",
     "name": "guid"
@@ -332,8 +321,8 @@
       "_decorators-BOtej2xA.js"
     ]
   },
-  "_instancedMesh-CeYYi_kr.js": {
-    "file": "assets/instancedMesh-CeYYi_kr.js",
+  "_instancedMesh-BysvEl-X.js": {
+    "file": "assets/instancedMesh-BysvEl-X.js",
     "name": "instancedMesh",
     "imports": [
       "_math.vector-cXUysvte.js",
@@ -341,7 +330,7 @@
       "_logger-CuBYPcDK.js",
       "_tools-Dn6DBqCZ.js",
       "_buffer-Co66ag14.js",
-      "_mesh-nharsQo9.js"
+      "_mesh-B5K4LLhL.js"
     ]
   },
   "_light-CL9GVEpt.js": {
@@ -376,17 +365,17 @@
       "_src-MA5qcIZC.js"
     ]
   },
-  "_material.detailMapConfiguration-CtbsgEcu.js": {
-    "file": "assets/material.detailMapConfiguration-CtbsgEcu.js",
+  "_material.detailMapConfiguration-DFP28q-d.js": {
+    "file": "assets/material.detailMapConfiguration-DFP28q-d.js",
     "name": "material.detailMapConfiguration",
     "imports": [
       "_decorators-BOtej2xA.js",
-      "_materialDefines-V81cNDYN.js",
-      "_materialPluginBase-D1Gk46CK.js"
+      "_materialDefines-CBBe-SyX.js",
+      "_materialPluginBase-BfRTZa6D.js"
     ]
   },
-  "_materialDefines-V81cNDYN.js": {
-    "file": "assets/materialDefines-V81cNDYN.js",
+  "_materialDefines-CBBe-SyX.js": {
+    "file": "assets/materialDefines-CBBe-SyX.js",
     "name": "materialDefines",
     "imports": [
       "_observable-BmPG9gPP.js",
@@ -401,13 +390,13 @@
       "_lightConstants-BQuoJkMN.js",
       "_buffer-Co66ag14.js",
       "_math.plane-DA2QKE_X.js",
-      "_drawWrapper-BLiiWji8.js",
+      "_math.viewport-1s33kfOs.js",
       "_texture-BFawUibc.js",
       "_drawWrapper.functions-t22iQNzU.js"
     ]
   },
-  "_materialPluginBase-D1Gk46CK.js": {
-    "file": "assets/materialPluginBase-D1Gk46CK.js",
+  "_materialPluginBase-BfRTZa6D.js": {
+    "file": "assets/materialPluginBase-BfRTZa6D.js",
     "name": "materialPluginBase",
     "imports": [
       "_typeStore-Cu_sj2zM.js",
@@ -416,7 +405,7 @@
       "_math.size-D0gDANMB.js",
       "_tools.functions-Bf64XVYQ.js",
       "_babylon-shader-store-D-XQlhUT.js",
-      "_materialDefines-V81cNDYN.js"
+      "_materialDefines-CBBe-SyX.js"
     ]
   },
   "_math.axis-BC8rv4_x.js": {
@@ -484,14 +473,18 @@
       "_math.scalar.functions-lnL7TJ7T.js"
     ]
   },
-  "_math.viewport-Cp0w6PSE.js": {
-    "file": "assets/math.viewport-Cp0w6PSE.js",
-    "name": "math.viewport"
+  "_math.viewport-1s33kfOs.js": {
+    "file": "assets/math.viewport-1s33kfOs.js",
+    "name": "math.viewport",
+    "imports": [
+      "_tools.functions-Bf64XVYQ.js"
+    ]
   },
-  "_mesh-nharsQo9.js": {
-    "file": "assets/mesh-nharsQo9.js",
+  "_mesh-B5K4LLhL.js": {
+    "file": "assets/mesh-B5K4LLhL.js",
     "name": "mesh",
     "imports": [
+      "_preload-helper-yvApXQsr.js",
       "_scene-Bs7C7frO.js",
       "_observable-BmPG9gPP.js",
       "_math.vector-cXUysvte.js",
@@ -508,10 +501,9 @@
       "_math.frustum-cayF_M6f.js",
       "_lightConstants-BQuoJkMN.js",
       "_buffer-Co66ag14.js",
-      "_materialDefines-V81cNDYN.js",
+      "_materialDefines-CBBe-SyX.js",
+      "_math.viewport-1s33kfOs.js",
       "_math.axis-BC8rv4_x.js",
-      "_preload-helper-yvApXQsr.js",
-      "_math.viewport-Cp0w6PSE.js",
       "_texture-BFawUibc.js"
     ],
     "dynamicImports": [
@@ -534,11 +526,12 @@
     "file": "assets/observable-BmPG9gPP.js",
     "name": "observable"
   },
-  "_pbrMaterial-DHSLd-FD.js": {
-    "file": "assets/pbrMaterial-DHSLd-FD.js",
+  "_pbrMaterial-BHqAvso6.js": {
+    "file": "assets/pbrMaterial-BHqAvso6.js",
     "name": "pbrMaterial",
     "imports": [
       "_rolldown-runtime-hePW80VL.js",
+      "_preload-helper-yvApXQsr.js",
       "_scene-Bs7C7frO.js",
       "_math.vector-cXUysvte.js",
       "_typeStore-Cu_sj2zM.js",
@@ -551,16 +544,15 @@
       "_math.frustum-cayF_M6f.js",
       "_floatingOriginMatrixOverrides-DqLXf5j4.js",
       "_buffer-Co66ag14.js",
-      "_mesh-nharsQo9.js",
-      "_materialDefines-V81cNDYN.js",
-      "_preload-helper-yvApXQsr.js",
+      "_mesh-B5K4LLhL.js",
+      "_materialDefines-CBBe-SyX.js",
       "_texture-BFawUibc.js",
-      "_instancedMesh-CeYYi_kr.js",
+      "_instancedMesh-BysvEl-X.js",
       "_light-CL9GVEpt.js",
       "_imageProcessing-sVNWbZEE.js",
-      "_materialPluginBase-D1Gk46CK.js",
-      "_material.detailMapConfiguration-CtbsgEcu.js",
-      "_baseTexture.polynomial-DFbhb87H.js"
+      "_materialPluginBase-BfRTZa6D.js",
+      "_material.detailMapConfiguration-DFP28q-d.js",
+      "_baseTexture.polynomial-CILCzij2.js"
     ],
     "dynamicImports": [
       "_babylon-shaders-wgsl-Dn2J_dLO.js",
@@ -593,6 +585,14 @@
       "_rolldown-runtime-hePW80VL.js"
     ]
   },
+  "_redact-CJuC-jkP.js": {
+    "file": "assets/redact-CJuC-jkP.js",
+    "name": "redact"
+  },
+  "_resolution-Dt4792ov.js": {
+    "file": "assets/resolution-Dt4792ov.js",
+    "name": "resolution"
+  },
   "_rolldown-runtime-hePW80VL.js": {
     "file": "assets/rolldown-runtime-hePW80VL.js",
     "name": "rolldown-runtime"
@@ -623,8 +623,8 @@
     "file": "assets/shaderLanguage-CsgORKnQ.js",
     "name": "shaderLanguage"
   },
-  "_shaderMaterial-DXOjPSj2.js": {
-    "file": "assets/shaderMaterial-DXOjPSj2.js",
+  "_shaderMaterial-DFkw3NTU.js": {
+    "file": "assets/shaderMaterial-DFkw3NTU.js",
     "name": "shaderMaterial",
     "imports": [
       "_scene-Bs7C7frO.js",
@@ -634,7 +634,7 @@
       "_math.size-D0gDANMB.js",
       "_webRequest-dqz0dHXK.js",
       "_buffer-Co66ag14.js",
-      "_materialDefines-V81cNDYN.js",
+      "_materialDefines-CBBe-SyX.js",
       "_texture-BFawUibc.js"
     ]
   },
@@ -669,37 +669,32 @@
     "file": "assets/src-MA5qcIZC.js",
     "name": "src"
   },
-  "_standardMaterial-gUP0kJll.js": {
-    "file": "assets/standardMaterial-gUP0kJll.js",
+  "_standardMaterial-CX2Pne5m.js": {
+    "file": "assets/standardMaterial-CX2Pne5m.js",
     "name": "standardMaterial",
     "imports": [
+      "_preload-helper-yvApXQsr.js",
       "_scene-Bs7C7frO.js",
+      "_math.vector-cXUysvte.js",
       "_typeStore-Cu_sj2zM.js",
       "_math.color-Ccaij935.js",
+      "_logger-CuBYPcDK.js",
       "_decorators-BOtej2xA.js",
       "_math.size-D0gDANMB.js",
       "_math.frustum-cayF_M6f.js",
       "_floatingOriginMatrixOverrides-DqLXf5j4.js",
       "_buffer-Co66ag14.js",
-      "_materialDefines-V81cNDYN.js",
-      "_preload-helper-yvApXQsr.js",
+      "_mesh-B5K4LLhL.js",
+      "_materialDefines-CBBe-SyX.js",
+      "_instancedMesh-BysvEl-X.js",
+      "_shaderMaterial-DFkw3NTU.js",
       "_imageProcessing-sVNWbZEE.js",
-      "_material.detailMapConfiguration-CtbsgEcu.js"
+      "_material.detailMapConfiguration-DFP28q-d.js"
     ],
     "dynamicImports": [
       "_babylon-shaders-wgsl-Dn2J_dLO.js",
+      "_babylon-shaders-static-B5ITpmlb.js",
       "_babylon-shaders-glsl-CmJpXwhk.js"
-    ]
-  },
-  "_terrainLightPlugin-BzCyHxAJ.js": {
-    "file": "assets/terrainLightPlugin-BzCyHxAJ.js",
-    "name": "terrainLightPlugin",
-    "imports": [
-      "_cameraMath-C7akZyHP.js",
-      "_materialDefines-V81cNDYN.js",
-      "_materialPluginBase-D1Gk46CK.js",
-      "_standardMaterial-gUP0kJll.js",
-      "_shaderLanguage-CsgORKnQ.js"
     ]
   },
   "_texture-BFawUibc.js": {
@@ -719,10 +714,11 @@
       "_math.plane-DA2QKE_X.js"
     ]
   },
-  "_textureTools-B5hYYZEB.js": {
-    "file": "assets/textureTools-B5hYYZEB.js",
+  "_textureTools-Cpg6NDNb.js": {
+    "file": "assets/textureTools-Cpg6NDNb.js",
     "name": "textureTools",
     "imports": [
+      "_preload-helper-yvApXQsr.js",
       "_observable-BmPG9gPP.js",
       "_math.vector-cXUysvte.js",
       "_typeStore-Cu_sj2zM.js",
@@ -738,13 +734,12 @@
       "_math.plane-DA2QKE_X.js",
       "_math.path-BnUPJfuR.js",
       "_math.axis-BC8rv4_x.js",
-      "_preload-helper-yvApXQsr.js",
       "_texture-BFawUibc.js",
-      "_effectRenderer-hF3TTNmP.js",
+      "_effectRenderer-jsQImlJ-.js",
       "_thinEngine-DYkgvbIo.js"
     ],
     "dynamicImports": [
-      "_dumpTools-BbW24IE6.js",
+      "_dumpTools-Nfcu5uxp.js",
       "_babylon-shaders-static-B5ITpmlb.js",
       "node_modules/@babylonjs/core/Misc/dds.js",
       "node_modules/@babylonjs/core/Materials/Textures/Loaders/iesTextureLoader.js",
@@ -851,48 +846,25 @@
     "file": "assets/webRequest-dqz0dHXK.js",
     "name": "webRequest"
   },
-  "_webgpuConstants-DwLXHVhU.js": {
-    "file": "assets/webgpuConstants-DwLXHVhU.js",
-    "name": "webgpuConstants"
-  },
-  "_webgpuEngine-hjNZppf3.js": {
-    "file": "assets/webgpuEngine-hjNZppf3.js",
-    "name": "webgpuEngine",
-    "imports": [
-      "_math.scalar.functions-lnL7TJ7T.js",
-      "_math.color-Ccaij935.js",
-      "_logger-CuBYPcDK.js",
-      "_tools-Dn6DBqCZ.js",
-      "_tools.functions-Bf64XVYQ.js",
-      "_math.frustum-cayF_M6f.js",
-      "_lightConstants-BQuoJkMN.js",
-      "_dataBuffer-C-wqV4qF.js",
-      "_buffer-Co66ag14.js",
-      "_mesh-nharsQo9.js",
-      "_drawWrapper.functions-t22iQNzU.js",
-      "_buffer-BqCC0thD.js",
-      "_textureTools-B5hYYZEB.js",
-      "_babylon-shaders-static-B5ITpmlb.js",
-      "_thinEngine-DYkgvbIo.js",
-      "_webgpuConstants-DwLXHVhU.js"
-    ]
-  },
   "_workerPool-Dva09jEo.js": {
     "file": "assets/workerPool-Dva09jEo.js",
     "name": "workerPool"
   },
   "index.html": {
-    "file": "assets/index-VgTAQGPJ.js",
+    "file": "assets/index-TleUibFq.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
     "imports": [
       "_rolldown-runtime-hePW80VL.js",
-      "_browser-CdN9uobW.js",
+      "_browser-Dga0ON5S.js",
       "_src-MA5qcIZC.js",
       "_bytes-CNM8Dsq1.js",
       "_src-DexEWiuD.js",
       "_cameraMath-C7akZyHP.js",
+      "_preload-helper-yvApXQsr.js",
+      "_resolution-Dt4792ov.js",
+      "_manifest-D2xMkZa7.js",
       "_scene-Bs7C7frO.js",
       "_observable-BmPG9gPP.js",
       "_math.vector-cXUysvte.js",
@@ -911,41 +883,36 @@
       "_tools.functions-Bf64XVYQ.js",
       "_babylon-shader-store-D-XQlhUT.js",
       "_math.frustum-cayF_M6f.js",
+      "_lightConstants-BQuoJkMN.js",
+      "_dataBuffer-C-wqV4qF.js",
       "_buffer-Co66ag14.js",
       "_pointerEvents-eWS9Fuue.js",
       "_math.plane-DA2QKE_X.js",
       "_math.path-BnUPJfuR.js",
-      "_mesh-nharsQo9.js",
-      "_materialDefines-V81cNDYN.js",
-      "_drawWrapper-BLiiWji8.js",
+      "_mesh-B5K4LLhL.js",
+      "_materialDefines-CBBe-SyX.js",
+      "_math.viewport-1s33kfOs.js",
       "_math.axis-BC8rv4_x.js",
-      "_preload-helper-yvApXQsr.js",
-      "_math.viewport-Cp0w6PSE.js",
       "_texture-BFawUibc.js",
-      "_instancedMesh-CeYYi_kr.js",
+      "_drawWrapper.functions-t22iQNzU.js",
       "_light-CL9GVEpt.js",
-      "_buffer-BqCC0thD.js",
-      "_textureTools-B5hYYZEB.js",
+      "_buffer-DidayXrd.js",
+      "_textureTools-Cpg6NDNb.js",
       "_babylon-shaders-static-B5ITpmlb.js",
-      "_effectRenderer-hF3TTNmP.js",
+      "_effectRenderer-jsQImlJ-.js",
       "_thinEngine-DYkgvbIo.js",
-      "_shaderMaterial-DXOjPSj2.js",
-      "_webgpuEngine-hjNZppf3.js",
-      "_freeCamera-BKOHbMqA.js",
-      "_materialPluginBase-D1Gk46CK.js",
-      "_standardMaterial-gUP0kJll.js",
-      "_constants-CyZt4oGm.js",
-      "_shaderLanguage-CsgORKnQ.js",
-      "_terrainLightPlugin-BzCyHxAJ.js",
-      "_manifest-D2xMkZa7.js"
+      "_shaderMaterial-DFkw3NTU.js",
+      "_standardMaterial-CX2Pne5m.js",
+      "_materialPluginBase-BfRTZa6D.js",
+      "_shaderLanguage-CsgORKnQ.js"
     ],
     "dynamicImports": [
-      "_babylon-shaders-wgsl-Dn2J_dLO.js",
-      "_babylon-shaders-static-B5ITpmlb.js",
-      "_babylon-shaders-glsl-CmJpXwhk.js",
       "node_modules/@foss-earth/sky/src/starCatalogueTiers/tier0.ts",
       "node_modules/@foss-earth/sky/src/starCatalogueTiers/tier1.ts",
       "node_modules/@foss-earth/sky/src/starCatalogueTiers/tier2.ts",
+      "_babylon-shaders-wgsl-Dn2J_dLO.js",
+      "_babylon-shaders-static-B5ITpmlb.js",
+      "_babylon-shaders-glsl-CmJpXwhk.js",
       "node_modules/@foss-earth/engine/src/visualization/compassCenterSphere.ts",
       "node_modules/@foss-earth/engine/src/babylon/earthAreaOverlay.ts",
       "node_modules/@foss-earth/engine/src/babylon/terrainRegionOverlay.ts",
@@ -957,11 +924,12 @@
       "src/app/thumbnailBackend.ts",
       "node_modules/@felipegalind0/gamepad-tools/dist/ui/index.js",
       "src/share/feature.ts",
+      "src/record/feature.ts",
       "node_modules/react-dom/client.js",
       "src/app/GlobeOverlay.tsx"
     ],
     "css": [
-      "assets/index-D0421-B3.css"
+      "assets/index-CLuYcmDr.css"
     ],
     "assets": [
       "assets/egm2008-60-bDxgbz8U.bin",
@@ -974,17 +942,23 @@
       "assets/googlePreparation.worker-sGqikEbA.js",
       "assets/groundBvh.worker-C5gd0nwv.js",
       "assets/vectorDecode.worker-Drfbwpvt.js",
-      "assets/skyEvaluation.worker-BoWb6PXr.js",
-      "assets/skySharedHelper.worker-BqIP9ECd.js"
+      "assets/coastlineSdf.worker-D3J1E556.js",
+      "assets/skyEvaluation.worker-CnjsS4w3.js",
+      "assets/skySharedHelper.worker-BqIP9ECd.js",
+      "assets/AtkinsonHyperlegible-Regular-1_ta03dY.woff2",
+      "assets/AtkinsonHyperlegible-Italic-DlTlrXTg.woff2",
+      "assets/AtkinsonHyperlegible-Bold-CtVlnhDi.woff2",
+      "assets/AtkinsonHyperlegible-BoldItalic-DuBDhkhd.woff2"
     ]
   },
   "node_modules/3d-tiles-renderer/build/index.babylonjs.js": {
-    "file": "assets/index.babylonjs-Cb68T1Pi.js",
+    "file": "assets/index.babylonjs-Cpt_hNNq.js",
     "name": "index.babylonjs",
     "src": "node_modules/3d-tiles-renderer/build/index.babylonjs.js",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-hePW80VL.js",
+      "_preload-helper-yvApXQsr.js",
       "_scene-Bs7C7frO.js",
       "_observable-BmPG9gPP.js",
       "_math.vector-cXUysvte.js",
@@ -1005,22 +979,19 @@
       "_buffer-Co66ag14.js",
       "_pointerEvents-eWS9Fuue.js",
       "_math.plane-DA2QKE_X.js",
-      "_mesh-nharsQo9.js",
-      "_materialDefines-V81cNDYN.js",
-      "_preload-helper-yvApXQsr.js",
+      "_mesh-B5K4LLhL.js",
+      "_materialDefines-CBBe-SyX.js",
       "_texture-BFawUibc.js",
       "_light-CL9GVEpt.js",
-      "_pbrMaterial-DHSLd-FD.js",
-      "_buffer-BqCC0thD.js",
+      "_pbrMaterial-BHqAvso6.js",
+      "_buffer-DidayXrd.js",
       "_spatialWebAudio-DmiRWwlf.js",
       "_webAudioSoundSource-DZD4A5NC.js",
       "_webAudioStaticSound-B7fh76J9.js",
       "_webAudioStreamingSound-DYgvPJFz.js",
-      "_textureTools-B5hYYZEB.js",
-      "_freeCamera-BKOHbMqA.js",
-      "_constants-CyZt4oGm.js",
-      "_abstractEngine.cubeTexture-Dqi-XxoY.js",
-      "_environmentTextureTools-yewcQXSm.js",
+      "_textureTools-Cpg6NDNb.js",
+      "_abstractEngine.cubeTexture-Bp-eN5eV.js",
+      "_environmentTextureTools-CsnYGaIa.js",
       "_flowGraphBlock-CnCenJAW.js",
       "_flowGraphAssetsContext-WtUyuDAI.js",
       "_flowGraphExecutionBlock-BQwplnqf.js",
@@ -1082,7 +1053,7 @@
       "node_modules/@babylonjs/loaders/glTF/2.0/glTFLoaderAnimation.js",
       "node_modules/@babylonjs/core/Materials/PBR/openpbrMaterial.js",
       "node_modules/@babylonjs/loaders/glTF/2.0/openpbrMaterialLoadingAdapter.js",
-      "_pbrMaterial-DHSLd-FD.js",
+      "_pbrMaterial-BHqAvso6.js",
       "node_modules/@babylonjs/loaders/glTF/2.0/pbrMaterialLoadingAdapter.js",
       "node_modules/@babylonjs/loaders/glTF/2.0/Extensions/KHR_interactivity/flowGraphGLTFDataProvider.js"
     ]
@@ -1097,7 +1068,7 @@
     ]
   },
   "node_modules/@babylonjs/core/Animations/animationGroup.js": {
-    "file": "assets/animationGroup-5yA7QEZL.js",
+    "file": "assets/animationGroup-B02kciG8.js",
     "name": "animationGroup",
     "src": "node_modules/@babylonjs/core/Animations/animationGroup.js",
     "isDynamicEntry": true,
@@ -1133,7 +1104,7 @@
     ]
   },
   "node_modules/@babylonjs/core/FlowGraph/Blocks/Data/Math/flowGraphMathBlocks.js": {
-    "file": "assets/flowGraphMathBlocks-BVrHcFMr.js",
+    "file": "assets/flowGraphMathBlocks-BQYb0Two.js",
     "name": "flowGraphMathBlocks",
     "src": "node_modules/@babylonjs/core/FlowGraph/Blocks/Data/Math/flowGraphMathBlocks.js",
     "isDynamicEntry": true,
@@ -1173,7 +1144,7 @@
     ]
   },
   "node_modules/@babylonjs/core/FlowGraph/Blocks/Data/Math/flowGraphVectorMathBlocks.js": {
-    "file": "assets/flowGraphVectorMathBlocks-Dj9vmAWs.js",
+    "file": "assets/flowGraphVectorMathBlocks-CQ72JGbH.js",
     "name": "flowGraphVectorMathBlocks",
     "src": "node_modules/@babylonjs/core/FlowGraph/Blocks/Data/Math/flowGraphVectorMathBlocks.js",
     "isDynamicEntry": true,
@@ -1213,7 +1184,7 @@
     ]
   },
   "node_modules/@babylonjs/core/FlowGraph/Blocks/Data/Utils/flowGraphArrayIndexBlock.js": {
-    "file": "assets/flowGraphArrayIndexBlock-CYVJhhtz.js",
+    "file": "assets/flowGraphArrayIndexBlock-BJ3cQQ2P.js",
     "name": "flowGraphArrayIndexBlock",
     "src": "node_modules/@babylonjs/core/FlowGraph/Blocks/Data/Utils/flowGraphArrayIndexBlock.js",
     "isDynamicEntry": true,
@@ -1283,7 +1254,7 @@
     ]
   },
   "node_modules/@babylonjs/core/FlowGraph/Blocks/Data/flowGraphDataSwitchBlock.js": {
-    "file": "assets/flowGraphDataSwitchBlock-et60ALJr.js",
+    "file": "assets/flowGraphDataSwitchBlock-MKjACC3f.js",
     "name": "flowGraphDataSwitchBlock",
     "src": "node_modules/@babylonjs/core/FlowGraph/Blocks/Data/flowGraphDataSwitchBlock.js",
     "isDynamicEntry": true,
@@ -1294,7 +1265,7 @@
     ]
   },
   "node_modules/@babylonjs/core/FlowGraph/Blocks/Data/flowGraphGetAssetBlock.js": {
-    "file": "assets/flowGraphGetAssetBlock-Du0FaTMu.js",
+    "file": "assets/flowGraphGetAssetBlock-B2FwOuO8.js",
     "name": "flowGraphGetAssetBlock",
     "src": "node_modules/@babylonjs/core/FlowGraph/Blocks/Data/flowGraphGetAssetBlock.js",
     "isDynamicEntry": true,
@@ -1338,7 +1309,7 @@
     ]
   },
   "node_modules/@babylonjs/core/FlowGraph/Blocks/Event/flowGraphMeshPickEventBlock.js": {
-    "file": "assets/flowGraphMeshPickEventBlock-DjVYFYaY.js",
+    "file": "assets/flowGraphMeshPickEventBlock-Dh0WdUYE.js",
     "name": "flowGraphMeshPickEventBlock",
     "src": "node_modules/@babylonjs/core/FlowGraph/Blocks/Event/flowGraphMeshPickEventBlock.js",
     "isDynamicEntry": true,
@@ -1350,7 +1321,7 @@
     ]
   },
   "node_modules/@babylonjs/core/FlowGraph/Blocks/Event/flowGraphPointerOutEventBlock.js": {
-    "file": "assets/flowGraphPointerOutEventBlock-8V7uD5rB.js",
+    "file": "assets/flowGraphPointerOutEventBlock-B4kCNHJa.js",
     "name": "flowGraphPointerOutEventBlock",
     "src": "node_modules/@babylonjs/core/FlowGraph/Blocks/Event/flowGraphPointerOutEventBlock.js",
     "isDynamicEntry": true,
@@ -1361,7 +1332,7 @@
     ]
   },
   "node_modules/@babylonjs/core/FlowGraph/Blocks/Event/flowGraphPointerOverEventBlock.js": {
-    "file": "assets/flowGraphPointerOverEventBlock-MMUNdKKK.js",
+    "file": "assets/flowGraphPointerOverEventBlock-dMLEW96U.js",
     "name": "flowGraphPointerOverEventBlock",
     "src": "node_modules/@babylonjs/core/FlowGraph/Blocks/Event/flowGraphPointerOverEventBlock.js",
     "isDynamicEntry": true,
@@ -1372,7 +1343,7 @@
     ]
   },
   "node_modules/@babylonjs/core/FlowGraph/Blocks/Event/flowGraphReceiveCustomEventBlock.js": {
-    "file": "assets/flowGraphReceiveCustomEventBlock-DIw8AN5V.js",
+    "file": "assets/flowGraphReceiveCustomEventBlock-pE7GCdnI.js",
     "name": "flowGraphReceiveCustomEventBlock",
     "src": "node_modules/@babylonjs/core/FlowGraph/Blocks/Event/flowGraphReceiveCustomEventBlock.js",
     "isDynamicEntry": true,
@@ -1383,7 +1354,7 @@
     ]
   },
   "node_modules/@babylonjs/core/FlowGraph/Blocks/Event/flowGraphSceneReadyEventBlock.js": {
-    "file": "assets/flowGraphSceneReadyEventBlock-Dkzu364y.js",
+    "file": "assets/flowGraphSceneReadyEventBlock-Dlv-eVd6.js",
     "name": "flowGraphSceneReadyEventBlock",
     "src": "node_modules/@babylonjs/core/FlowGraph/Blocks/Event/flowGraphSceneReadyEventBlock.js",
     "isDynamicEntry": true,
@@ -1393,7 +1364,7 @@
     ]
   },
   "node_modules/@babylonjs/core/FlowGraph/Blocks/Event/flowGraphSceneTickEventBlock.js": {
-    "file": "assets/flowGraphSceneTickEventBlock-BGJ89CZl.js",
+    "file": "assets/flowGraphSceneTickEventBlock-BYxH9vvb.js",
     "name": "flowGraphSceneTickEventBlock",
     "src": "node_modules/@babylonjs/core/FlowGraph/Blocks/Event/flowGraphSceneTickEventBlock.js",
     "isDynamicEntry": true,
@@ -1414,7 +1385,7 @@
     ]
   },
   "node_modules/@babylonjs/core/FlowGraph/Blocks/Execution/Animation/flowGraphBezierCurveEasingBlock.js": {
-    "file": "assets/flowGraphBezierCurveEasingBlock-ClEihUVI.js",
+    "file": "assets/flowGraphBezierCurveEasingBlock-BSAt25TW.js",
     "name": "flowGraphBezierCurveEasingBlock",
     "src": "node_modules/@babylonjs/core/FlowGraph/Blocks/Execution/Animation/flowGraphBezierCurveEasingBlock.js",
     "isDynamicEntry": true,
@@ -1425,7 +1396,7 @@
     ]
   },
   "node_modules/@babylonjs/core/FlowGraph/Blocks/Execution/Animation/flowGraphEasingBlock.js": {
-    "file": "assets/flowGraphEasingBlock-Dy6FfZRm.js",
+    "file": "assets/flowGraphEasingBlock-BMrVbS9t.js",
     "name": "flowGraphEasingBlock",
     "src": "node_modules/@babylonjs/core/FlowGraph/Blocks/Execution/Animation/flowGraphEasingBlock.js",
     "isDynamicEntry": true,
@@ -1436,7 +1407,7 @@
     ]
   },
   "node_modules/@babylonjs/core/FlowGraph/Blocks/Execution/Animation/flowGraphInterpolationBlock.js": {
-    "file": "assets/flowGraphInterpolationBlock-Q6LAJaM-.js",
+    "file": "assets/flowGraphInterpolationBlock-DgHvrOwt.js",
     "name": "flowGraphInterpolationBlock",
     "src": "node_modules/@babylonjs/core/FlowGraph/Blocks/Execution/Animation/flowGraphInterpolationBlock.js",
     "isDynamicEntry": true,
@@ -1458,7 +1429,7 @@
     ]
   },
   "node_modules/@babylonjs/core/FlowGraph/Blocks/Execution/Animation/flowGraphPlayAnimationBlock.js": {
-    "file": "assets/flowGraphPlayAnimationBlock-Cj8XShOD.js",
+    "file": "assets/flowGraphPlayAnimationBlock-Do7zAUZ7.js",
     "name": "flowGraphPlayAnimationBlock",
     "src": "node_modules/@babylonjs/core/FlowGraph/Blocks/Execution/Animation/flowGraphPlayAnimationBlock.js",
     "isDynamicEntry": true,
@@ -1493,7 +1464,7 @@
     ]
   },
   "node_modules/@babylonjs/core/FlowGraph/Blocks/Execution/ControlFlow/flowGraphCancelDelayBlock.js": {
-    "file": "assets/flowGraphCancelDelayBlock-uZoHRnsX.js",
+    "file": "assets/flowGraphCancelDelayBlock-Bw_mm_o_.js",
     "name": "flowGraphCancelDelayBlock",
     "src": "node_modules/@babylonjs/core/FlowGraph/Blocks/Execution/ControlFlow/flowGraphCancelDelayBlock.js",
     "isDynamicEntry": true,
@@ -1549,7 +1520,7 @@
     ]
   },
   "node_modules/@babylonjs/core/FlowGraph/Blocks/Execution/ControlFlow/flowGraphForLoopBlock.js": {
-    "file": "assets/flowGraphForLoopBlock-JHY2cf8l.js",
+    "file": "assets/flowGraphForLoopBlock-B8nNaY_D.js",
     "name": "flowGraphForLoopBlock",
     "src": "node_modules/@babylonjs/core/FlowGraph/Blocks/Execution/ControlFlow/flowGraphForLoopBlock.js",
     "isDynamicEntry": true,
@@ -1595,7 +1566,7 @@
     ]
   },
   "node_modules/@babylonjs/core/FlowGraph/Blocks/Execution/ControlFlow/flowGraphSwitchBlock.js": {
-    "file": "assets/flowGraphSwitchBlock-CK0ghcXu.js",
+    "file": "assets/flowGraphSwitchBlock-BtRYh-Qq.js",
     "name": "flowGraphSwitchBlock",
     "src": "node_modules/@babylonjs/core/FlowGraph/Blocks/Execution/ControlFlow/flowGraphSwitchBlock.js",
     "isDynamicEntry": true,
@@ -1675,11 +1646,12 @@
     ]
   },
   "node_modules/@babylonjs/core/Materials/PBR/openpbrMaterial.js": {
-    "file": "assets/openpbrMaterial-vNMDOCdS.js",
+    "file": "assets/openpbrMaterial-Ci_tenar.js",
     "name": "openpbrMaterial",
     "src": "node_modules/@babylonjs/core/Materials/PBR/openpbrMaterial.js",
     "isDynamicEntry": true,
     "imports": [
+      "_preload-helper-yvApXQsr.js",
       "_math.vector-cXUysvte.js",
       "_typeStore-Cu_sj2zM.js",
       "_math.color-Ccaij935.js",
@@ -1690,10 +1662,9 @@
       "_math.frustum-cayF_M6f.js",
       "_floatingOriginMatrixOverrides-DqLXf5j4.js",
       "_buffer-Co66ag14.js",
-      "_materialDefines-V81cNDYN.js",
-      "_preload-helper-yvApXQsr.js",
+      "_materialDefines-CBBe-SyX.js",
       "_texture-BFawUibc.js",
-      "_pbrMaterial-DHSLd-FD.js",
+      "_pbrMaterial-BHqAvso6.js",
       "_imageProcessing-sVNWbZEE.js"
     ],
     "dynamicImports": [
@@ -1713,22 +1684,22 @@
     ]
   },
   "node_modules/@babylonjs/core/Materials/Textures/Loaders/ddsTextureLoader.js": {
-    "file": "assets/ddsTextureLoader-BEBDOUTf.js",
+    "file": "assets/ddsTextureLoader-BHsOgGVl.js",
     "name": "ddsTextureLoader",
     "src": "node_modules/@babylonjs/core/Materials/Textures/Loaders/ddsTextureLoader.js",
     "isDynamicEntry": true,
     "imports": [
-      "_textureTools-B5hYYZEB.js",
+      "_textureTools-Cpg6NDNb.js",
       "node_modules/@babylonjs/core/Misc/dds.js"
     ]
   },
   "node_modules/@babylonjs/core/Materials/Textures/Loaders/envTextureLoader.js": {
-    "file": "assets/envTextureLoader-dZkQgUIn.js",
+    "file": "assets/envTextureLoader-DXcr2fJX.js",
     "name": "envTextureLoader",
     "src": "node_modules/@babylonjs/core/Materials/Textures/Loaders/envTextureLoader.js",
     "isDynamicEntry": true,
     "imports": [
-      "_environmentTextureTools-yewcQXSm.js"
+      "_environmentTextureTools-CsnYGaIa.js"
     ]
   },
   "node_modules/@babylonjs/core/Materials/Textures/Loaders/exrTextureLoader.js": {
@@ -1787,24 +1758,25 @@
     "isDynamicEntry": true
   },
   "node_modules/@babylonjs/core/Misc/dds.js": {
-    "file": "assets/dds-Dnax2x-t.js",
+    "file": "assets/dds-dL5XQod3.js",
     "name": "dds",
     "src": "node_modules/@babylonjs/core/Misc/dds.js",
     "isDynamicEntry": true,
     "imports": [
       "_math.scalar.functions-lnL7TJ7T.js",
       "_logger-CuBYPcDK.js",
-      "_textureTools-B5hYYZEB.js",
-      "_abstractEngine.cubeTexture-Dqi-XxoY.js",
-      "_cubemapToSphericalPolynomial-BZ6ftHKh.js"
+      "_textureTools-Cpg6NDNb.js",
+      "_abstractEngine.cubeTexture-Bp-eN5eV.js",
+      "_cubemapToSphericalPolynomial-BH11Z8E0.js"
     ]
   },
   "node_modules/@babylonjs/core/Misc/screenshotTools.js": {
-    "file": "assets/screenshotTools-BEW3rd-D.js",
+    "file": "assets/screenshotTools-D2WqLq6G.js",
     "name": "screenshotTools",
     "src": "node_modules/@babylonjs/core/Misc/screenshotTools.js",
     "isDynamicEntry": true,
     "imports": [
+      "_preload-helper-yvApXQsr.js",
       "_scene-Bs7C7frO.js",
       "_observable-BmPG9gPP.js",
       "_math.vector-cXUysvte.js",
@@ -1816,11 +1788,10 @@
       "_math.size-D0gDANMB.js",
       "_tools.functions-Bf64XVYQ.js",
       "_pointerEvents-eWS9Fuue.js",
-      "_preload-helper-yvApXQsr.js",
       "_texture-BFawUibc.js",
-      "_textureTools-B5hYYZEB.js",
-      "_effectRenderer-hF3TTNmP.js",
-      "_dumpTools-BbW24IE6.js",
+      "_textureTools-Cpg6NDNb.js",
+      "_effectRenderer-jsQImlJ-.js",
+      "_dumpTools-Nfcu5uxp.js",
       "index.html"
     ],
     "dynamicImports": [
@@ -1829,7 +1800,7 @@
     ]
   },
   "node_modules/@babylonjs/loaders/glTF/2.0/Extensions/KHR_interactivity/flowGraphGLTFDataProvider.js": {
-    "file": "assets/flowGraphGLTFDataProvider-0hEWxcCj.js",
+    "file": "assets/flowGraphGLTFDataProvider-Dg18OguG.js",
     "name": "flowGraphGLTFDataProvider",
     "src": "node_modules/@babylonjs/loaders/glTF/2.0/Extensions/KHR_interactivity/flowGraphGLTFDataProvider.js",
     "isDynamicEntry": true,
@@ -1838,7 +1809,7 @@
     ]
   },
   "node_modules/@babylonjs/loaders/glTF/2.0/glTFLoaderAnimation.js": {
-    "file": "assets/glTFLoaderAnimation-oUtopyEy.js",
+    "file": "assets/glTFLoaderAnimation-BSiuWoGO.js",
     "name": "glTFLoaderAnimation",
     "src": "node_modules/@babylonjs/loaders/glTF/2.0/glTFLoaderAnimation.js",
     "isDynamicEntry": true,
@@ -1847,7 +1818,7 @@
     ]
   },
   "node_modules/@babylonjs/loaders/glTF/2.0/openpbrMaterialLoadingAdapter.js": {
-    "file": "assets/openpbrMaterialLoadingAdapter-QOhC4v6v.js",
+    "file": "assets/openpbrMaterialLoadingAdapter-87omi-5D.js",
     "name": "openpbrMaterialLoadingAdapter",
     "src": "node_modules/@babylonjs/loaders/glTF/2.0/openpbrMaterialLoadingAdapter.js",
     "isDynamicEntry": true,
@@ -1856,7 +1827,7 @@
     ]
   },
   "node_modules/@babylonjs/loaders/glTF/2.0/pbrMaterialLoadingAdapter.js": {
-    "file": "assets/pbrMaterialLoadingAdapter-BJBa09Zy.js",
+    "file": "assets/pbrMaterialLoadingAdapter-BB1_ppjm.js",
     "name": "pbrMaterialLoadingAdapter",
     "src": "node_modules/@babylonjs/loaders/glTF/2.0/pbrMaterialLoadingAdapter.js",
     "isDynamicEntry": true,
@@ -1865,7 +1836,7 @@
     ]
   },
   "node_modules/@felipegalind0/gamepad-tools/dist/ui/index.js": {
-    "file": "assets/ui-ZtZ3AXxs.js",
+    "file": "assets/ui-7JyaWcdn.js",
     "name": "ui",
     "src": "node_modules/@felipegalind0/gamepad-tools/dist/ui/index.js",
     "isDynamicEntry": true,
@@ -1878,7 +1849,7 @@
     ]
   },
   "node_modules/@felipegalind0/gamepad-tools/dist/viewer/index.js": {
-    "file": "assets/viewer-B52FQwsp.js",
+    "file": "assets/viewer-qo2Q_9RS.js",
     "name": "viewer",
     "src": "node_modules/@felipegalind0/gamepad-tools/dist/viewer/index.js",
     "isDynamicEntry": true,
@@ -1898,11 +1869,10 @@
       "_buffer-Co66ag14.js",
       "_pointerEvents-eWS9Fuue.js",
       "_math.path-BnUPJfuR.js",
-      "_mesh-nharsQo9.js",
+      "_mesh-B5K4LLhL.js",
       "_texture-BFawUibc.js",
-      "_buffer-BqCC0thD.js",
-      "_webgpuEngine-hjNZppf3.js",
-      "_standardMaterial-gUP0kJll.js",
+      "_buffer-DidayXrd.js",
+      "_standardMaterial-CX2Pne5m.js",
       "index.html"
     ]
   },
@@ -1919,20 +1889,20 @@
     "src": "node_modules/@foss-earth/engine/assets/geoid/egm2008-60.bin"
   },
   "node_modules/@foss-earth/engine/src/babylon/earthAreaOverlay.ts": {
-    "file": "assets/earthAreaOverlay-DzziXGQ3.js",
+    "file": "assets/earthAreaOverlay-B0oANThS.js",
     "name": "earthAreaOverlay",
     "src": "node_modules/@foss-earth/engine/src/babylon/earthAreaOverlay.ts",
     "isDynamicEntry": true,
     "imports": [
       "_math.vector-cXUysvte.js",
       "_math.color-Ccaij935.js",
-      "_mesh-nharsQo9.js",
-      "_standardMaterial-gUP0kJll.js",
+      "_mesh-B5K4LLhL.js",
+      "_standardMaterial-CX2Pne5m.js",
       "index.html"
     ]
   },
   "node_modules/@foss-earth/engine/src/babylon/terrainRegionOverlay.ts": {
-    "file": "assets/terrainRegionOverlay-Bvgazj5b.js",
+    "file": "assets/terrainRegionOverlay-2RW8LUMF.js",
     "name": "terrainRegionOverlay",
     "src": "node_modules/@foss-earth/engine/src/babylon/terrainRegionOverlay.ts",
     "isDynamicEntry": true,
@@ -1940,37 +1910,37 @@
       "_cameraMath-C7akZyHP.js",
       "_math.vector-cXUysvte.js",
       "_math.color-Ccaij935.js",
-      "_mesh-nharsQo9.js",
-      "_standardMaterial-gUP0kJll.js",
+      "_mesh-B5K4LLhL.js",
+      "_standardMaterial-CX2Pne5m.js",
       "index.html"
     ]
   },
   "node_modules/@foss-earth/engine/src/visualization/compassCenterSphere.ts": {
-    "file": "assets/compassCenterSphere-CYgU0SDI.js",
+    "file": "assets/compassCenterSphere-6h_YJZaf.js",
     "name": "compassCenterSphere",
     "src": "node_modules/@foss-earth/engine/src/visualization/compassCenterSphere.ts",
     "isDynamicEntry": true,
     "imports": [
       "_math.vector-cXUysvte.js",
       "_math.color-Ccaij935.js",
-      "_mesh-nharsQo9.js",
-      "_shaderMaterial-DXOjPSj2.js",
+      "_mesh-B5K4LLhL.js",
+      "_shaderMaterial-DFkw3NTU.js",
       "_shaderLanguage-CsgORKnQ.js",
       "index.html"
     ]
   },
   "node_modules/@foss-earth/renderer/src/babylon/google.ts": {
-    "file": "assets/google-BVpwii1s.js",
+    "file": "assets/google-ChT6PaTu.js",
     "name": "google",
     "src": "node_modules/@foss-earth/renderer/src/babylon/google.ts",
     "isDynamicEntry": true,
     "imports": [
       "_math.vector-cXUysvte.js",
       "_math.color-Ccaij935.js",
-      "_mesh-nharsQo9.js",
-      "_materialDefines-V81cNDYN.js",
+      "_mesh-B5K4LLhL.js",
+      "_materialDefines-CBBe-SyX.js",
       "_texture-BFawUibc.js",
-      "_pbrMaterial-DHSLd-FD.js"
+      "_pbrMaterial-BHqAvso6.js"
     ]
   },
   "node_modules/@foss-earth/scenes/src/authoring.ts": {
@@ -2018,12 +1988,12 @@
     ]
   },
   "src/app/GlobeOverlay.tsx": {
-    "file": "assets/GlobeOverlay-Dm7PADbI.js",
+    "file": "assets/GlobeOverlay-kD-EpWe8.js",
     "name": "GlobeOverlay",
     "src": "src/app/GlobeOverlay.tsx",
     "isDynamicEntry": true,
     "imports": [
-      "_browser-CdN9uobW.js",
+      "_browser-Dga0ON5S.js",
       "_preload-helper-yvApXQsr.js",
       "index.html",
       "_react-dom-ByqcrMAm.js",
@@ -2034,25 +2004,25 @@
       "src/scenes/index.ts"
     ],
     "css": [
-      "assets/GlobeOverlay-DzP6jp8n.css"
+      "assets/GlobeOverlay-RuUrgd8l.css"
     ]
   },
   "src/app/poseEditor/editor.ts": {
-    "file": "assets/editor-ChFR-oRP.js",
+    "file": "assets/editor-De4DeVWF.js",
     "name": "editor",
     "src": "src/app/poseEditor/editor.ts",
     "isDynamicEntry": true,
     "imports": [
-      "_browser-CdN9uobW.js",
+      "_browser-Dga0ON5S.js",
       "index.html",
       "_poseEditTab-0T241VFP.js"
     ],
     "css": [
-      "assets/editor-Ct7kpRfh.css"
+      "assets/editor-Ev8Mwtax.css"
     ]
   },
   "src/app/thumbnailBackend.ts": {
-    "file": "assets/thumbnailBackend-Di_QN5lG.js",
+    "file": "assets/thumbnailBackend-BKNjgTkG.js",
     "name": "thumbnailBackend",
     "src": "src/app/thumbnailBackend.ts",
     "isDynamicEntry": true,
@@ -2076,17 +2046,30 @@
     ]
   },
   "src/app/thumbnailWebGpu.ts": {
-    "file": "assets/thumbnailWebGpu-BZqwvqSl.js",
+    "file": "assets/thumbnailWebGpu-BeGTVzsl.js",
     "name": "thumbnailWebGpu",
     "src": "src/app/thumbnailWebGpu.ts",
     "isDynamicEntry": true,
     "imports": [
-      "_webgpuConstants-DwLXHVhU.js",
+      "index.html",
       "_thumbnailOcclusion-Dq7SNB76.js"
     ]
   },
+  "src/record/feature.ts": {
+    "file": "assets/feature-B34DXAQs.js",
+    "name": "feature",
+    "src": "src/record/feature.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_browser-Dga0ON5S.js",
+      "_redact-CJuC-jkP.js"
+    ],
+    "css": [
+      "assets/feature-BTufzqxJ.css"
+    ]
+  },
   "src/scenes/index.ts": {
-    "file": "assets/scenes-CsV3onMP.js",
+    "file": "assets/scenes-B3P1J2bi.js",
     "name": "scenes",
     "src": "src/scenes/index.ts",
     "isDynamicEntry": true,
@@ -2098,21 +2081,22 @@
     ]
   },
   "src/share/feature.ts": {
-    "file": "assets/feature-GwNnIuT7.js",
+    "file": "assets/feature-BAs7HQ5b.js",
     "name": "feature",
     "src": "src/share/feature.ts",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-hePW80VL.js",
-      "_browser-CdN9uobW.js",
+      "_browser-Dga0ON5S.js",
       "_preload-helper-yvApXQsr.js",
-      "index.html"
+      "index.html",
+      "_redact-CJuC-jkP.js"
     ],
     "dynamicImports": [
       "node_modules/@babylonjs/core/Misc/screenshotTools.js"
     ],
     "css": [
-      "assets/feature-BP9GOTVT.css"
+      "assets/feature-DJCIuYgo.css"
     ]
   }
 }
