@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "datasetId": "ecco2-nas-gmoc-v1-z3-t12",
+  "title": "NASA ECCO2 Cube92 Global Ocean Circulation (2018)",
+  "source": "NASA ECCO2 Cube92 (cs_510, 0.25\u00b0, 50-level MITgcm, NAS ECCO Portal)",
+  "attribution": "Ocean velocity, temperature & salinity derived from NASA ECCO2 Cube92 (MITgcm / NASA NAS ECCO Portal).",
+  "generatedAt": "2026-12-31T08:29:43.457056Z",
+  "tileSize": 64,
+  "apron": 1,
+  "maxZoom": 3,
+  "timestamps": [
+    "2018-01-15",
+    "2018-02-20",
+    "2018-03-13",
+    "2018-04-12",
+    "2018-05-03",
+    "2018-06-14",
+    "2018-07-14",
+    "2018-08-16",
+    "2018-09-12",
+    "2018-10-12",
+    "2018-11-14",
+    "2018-12-14"
+  ],
+  "periodicLoop": true,
+  "depths": [
+    {
+      "depthMeters": 5.0,
+      "label": "5 m (Surface)",
+      "packUrl": "./depth-0005m.gmocpack",
+      "vMax": 2.5,
+      "tRange": {
+        "min": -2.0,
+        "max": 32.0
+      },
+      "sRange": {
+        "min": 30.0,
+        "max": 38.0
+      },
+      "maxZoom": 3,
+      "byteLength": 10563424,
+      "wetTileCount": 1992,
+      "totalTileCount": 2040,
+      "sha256": "48daefd1719f5d4ab8b61cec88dffe359518e718025f834ee6b81d47875d2509"
+    },
+    {
+      "depthMeters": 100.0,
+      "label": "100 m (Mixed Layer)",
+      "packUrl": "./depth-0100m.gmocpack",
+      "vMax": 2.0,
+      "tRange": {
+        "min": -2.0,
+        "max": 29.0
+      },
+      "sRange": {
+        "min": 31.0,
+        "max": 37.8
+      },
+      "maxZoom": 3,
+      "byteLength": 10589830,
+      "wetTileCount": 1944,
+      "totalTileCount": 2040,
+      "sha256": "07272c8a5ab5b583846ae64406d90290722148ef3febd36f2e638d28a02ba11f"
+    },
+    {
+      "depthMeters": 300.0,
+      "label": "300 m (Thermocline)",
+      "packUrl": "./depth-0300m.gmocpack",
+      "vMax": 1.4,
+      "tRange": {
+        "min": -2.0,
+        "max": 23.0
+      },
+      "sRange": {
+        "min": 32.5,
+        "max": 37.0
+      },
+      "maxZoom": 3,
+      "byteLength": 9838480,
+      "wetTileCount": 1920,
+      "totalTileCount": 2040,
+      "sha256": "39f1f91026f71612e37c8c1003a77264562713ab5b2ed591c276280b0e6aee85"
+    },
+    {
+      "depthMeters": 600.0,
+      "label": "600 m (Shallow/Deep)",
+      "packUrl": "./depth-0600m.gmocpack",
+      "vMax": 0.95,
+      "tRange": {
+        "min": -2.0,
+        "max": 17.0
+      },
+      "sRange": {
+        "min": 33.4,
+        "max": 36.4
+      },
+      "maxZoom": 3,
+      "byteLength": 9341198,
+      "wetTileCount": 1896,
+      "totalTileCount": 2040,
+      "sha256": "86a36ce69503256738785a7768cc1a8d4bfb6de67b7cc4ebb289e24cc287a9ee"
+    },
+    {
+      "depthMeters": 1000.0,
+      "label": "1000 m (Intermediate)",
+      "packUrl": "./depth-1000m.gmocpack",
+      "vMax": 0.65,
+      "tRange": {
+        "min": -2.0,
+        "max": 12.0
+      },
+      "sRange": {
+        "min": 33.8,
+        "max": 35.8
+      },
+      "maxZoom": 3,
+      "byteLength": 9191578,
+      "wetTileCount": 1884,
+      "totalTileCount": 2040,
+      "sha256": "cd2d3116c7a5eb0930f8127e3746f0c9927a5455868183050b410bdd7a9594f7"
+    },
+    {
+      "depthMeters": 1500.0,
+      "label": "1500 m (Upper NADW)",
+      "packUrl": "./depth-1500m.gmocpack",
+      "vMax": 0.5,
+      "tRange": {
+        "min": -2.0,
+        "max": 8.5
+      },
+      "sRange": {
+        "min": 34.2,
+        "max": 35.5
+      },
+      "maxZoom": 3,
+      "byteLength": 9058096,
+      "wetTileCount": 1872,
+      "totalTileCount": 2040,
+      "sha256": "91ceb86b6dcec3789ad2f04f5714d8c8c29335ad0af032267b75eafbc16bcc99"
+    },
+    {
+      "depthMeters": 2500.0,
+      "label": "2500 m (Deep NADW)",
+      "packUrl": "./depth-2500m.gmocpack",
+      "vMax": 0.45,
+      "tRange": {
+        "min": -2.0,
+        "max": 5.0
+      },
+      "sRange": {
+        "min": 34.4,
+        "max": 35.2
+      },
+      "maxZoom": 2,
+      "byteLength": 2463838,
+      "wetTileCount": 504,
+      "totalTileCount": 504,
+      "sha256": "b4e156762ce93f4954a5cb7db3dbebe4bd9479e4098207123d6c29ef0a03f6e2"
+    },
+    {
+      "depthMeters": 4000.0,
+      "label": "4000 m (Abyssal AABW)",
+      "packUrl": "./depth-4000m.gmocpack",
+      "vMax": 0.35,
+      "tRange": {
+        "min": -2.0,
+        "max": 3.0
+      },
+      "sRange": {
+        "min": 34.5,
+        "max": 35.0
+      },
+      "maxZoom": 2,
+      "byteLength": 2004153,
+      "wetTileCount": 504,
+      "totalTileCount": 504,
+      "sha256": "30171bc96fa501acaa2198c6d9272d52d1e8b5ea8b11bc5fc06b6a8d1308786a"
+    }
+  ]
+}
