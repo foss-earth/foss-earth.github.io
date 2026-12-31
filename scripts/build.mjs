@@ -10,7 +10,7 @@ const root = new URL('../', import.meta.url)
 const app = new URL('../app/dist/', root)
 const dist = new URL('dist/', root)
 /** The landing page's files, at the site's root as in this checkout. */
-export const LANDING = ['index.html', 'landing.css', 'foss-earth-sw.js']
+export const LANDING = ['index.html', 'landing.css', 'foss-earth-sw.js', 'GMOC/index.html']
 
 /**
  * The brand palette a page's <html> names (data-ui-theme), such as the UMN

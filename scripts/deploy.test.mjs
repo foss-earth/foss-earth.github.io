@@ -4,7 +4,17 @@ import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs'
 import path from 'node:path'
 import test from 'node:test'
 import { fileURLToPath } from 'node:url'
-import { publishedAppPage, publishSite } from './deploy.mjs'
+import { checkPublishInputs, publishedAppPage, publishSite } from './deploy.mjs'
+
+test('public deploy refuses local app or nested package changes before recording the build', () => {
+  const app = { name: 'globe', parts: [{ name: 'map', parts: [{ name: 'tiles' }] }] }
+  assert.doesNotThrow(() => checkPublishInputs(app))
+  assert.throws(() => checkPublishInputs({ ...app, dirty: true }), /Public deploy stopped.*globe/)
+  app.parts[0].parts[0].unpushed = true
+  assert.throws(() => checkPublishInputs(app), /Public deploy stopped.*tiles/)
+  app.parts[0].dirty = true
+  assert.throws(() => checkPublishInputs(app), /Public deploy stopped.*map, tiles/)
+})
 
 const fixtures = path.join(fileURLToPath(new URL('../', import.meta.url)), 'build', 'checks')
 const git = (cwd, ...args) => execFileSync('git', args, { cwd, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] }).trim()
@@ -40,6 +50,7 @@ function fixture(t) {
   const site = repository(path.join(folder, 'site'))
   put(site, 'index.html', 'new landing')
   put(site, 'landing.css', 'new css')
+  put(site, 'GMOC/index.html', 'ocean shortcut')
   put(site, 'foss-earth-sw.js', 'old worker')
   git(site, 'add', '.')
   git(site, 'commit', '-q', '-m', 'Landing page')
@@ -55,12 +66,12 @@ test('publishes the landing page over the app gh-pages has, with no Jekyll, and 
   const logs = []
   assert.equal(publishSite({ root: site, message: 'Deploy the landing page', log: line => logs.push(line) }).changed, true)
   assert.deepEqual(published(), {
-    '.gitignore': 'kept', '.nojekyll': '', 'app/assets/old.js': 'old app', 'app/index.html': '<script src="/app/assets/old.js"></script>',
+    '.gitignore': 'kept', '.nojekyll': '', 'GMOC/index.html': 'ocean shortcut', 'app/assets/old.js': 'old app', 'app/index.html': '<script src="/app/assets/old.js"></script>',
     'eac-prototype/index.html': 'prototype', 'examples/tiles/index.html': 'example',
     'foss-earth-sw.js': 'old worker', 'index.html': 'new landing', 'landing.css': 'new css',
   })
   assert.equal(git(site, 'log', '-1', '--format=%s', head()), 'Deploy the landing page')
-  assert.match(logs[0], /3 files changed/)
+  assert.match(logs[0], /4 files changed/)
   const before = head()
   assert.equal(publishSite({ root: site, message: 'Again', log: () => {} }).changed, false)
   assert.equal(head(), before)
@@ -70,12 +81,13 @@ test('replaces all but the kept pages with a new build', t => {
   const { site, published } = fixture(t)
   const dist = path.join(site, 'dist')
   put(dist, 'index.html', 'new landing')
+  put(dist, 'GMOC/index.html', 'ocean shortcut')
   put(dist, 'app/index.html', '<script src="/app/assets/new.js"></script>')
   put(dist, 'app/assets/new.js', 'new app')
   put(dist, 'app/.vite/manifest.json', '{}')
   publishSite({ root: site, dist, message: 'Deploy the Earth app', log: () => {} })
   assert.deepEqual(Object.keys(published()).sort(), [
-    '.gitignore', '.nojekyll', 'app/.vite/manifest.json', 'app/assets/new.js', 'app/index.html',
+    '.gitignore', '.nojekyll', 'GMOC/index.html', 'app/.vite/manifest.json', 'app/assets/new.js', 'app/index.html',
     'eac-prototype/index.html', 'examples/tiles/index.html', 'index.html',
   ])
 })

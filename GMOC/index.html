@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>GMOC ocean currents · FOSS Earth</title>
+    <link rel="icon" type="image/svg+xml" href="/app/favicon.svg" />
+  </head>
+  <body>
+    <a id="launch" href="/app/?launch=gmoc&amp;set.gmoc.enabled=1&amp;set.gmoc.playing=1">Open GMOC ocean currents in FOSS Earth</a>
+    <script>
+      const app = new URL(document.getElementById('launch').href)
+      const incoming = new URLSearchParams(location.search)
+      for (const [key, value] of app.searchParams) {
+        if (!incoming.has(key)) incoming.set(key, value)
+      }
+      app.search = incoming
+      app.hash = location.hash
+      location.replace(app.href)
+    </script>
+  </body>
+</html>

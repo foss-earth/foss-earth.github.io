@@ -5,6 +5,11 @@ app at `/app/`. The app itself is developed in
 [foss-earth/app](https://github.com/foss-earth/app); this repository only copies
 its build into the site.
 
+[Open GMOC ocean currents](https://foss-earth.github.io/GMOC/) launches the
+globe at the global ocean view with the GMOC tab selected and playback on.
+The shortcut preserves query settings and fragments. Both full and
+landing-only deploys include it.
+
 ## Build and preview
 
 With [app](https://github.com/foss-earth/app) checked out next to this
@@ -41,6 +46,11 @@ branch also holds pages that aren't built here, `/eac-prototype/` and
 steps are written in
 [foss-earth/docs](https://github.com/foss-earth/docs/blob/main/docs/deploying.md)
 so the other repositories can find them. Pushing `main` does not run this.
+
+Public deploys check the app and its linked packages for uncommitted changes
+and unpublished commits before recording the build and again after building.
+Use clean checkouts of the public sources to publish. Local builds and
+`npm run deploy -- --dry-run` can still preview work in progress.
 
 ## Project policies
 

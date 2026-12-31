@@ -16,6 +16,7 @@ export async function startSiteServer({ root, port = 4174, host = '127.0.0.1' })
   if (!Number.isInteger(port) || port < 0 || port > 65535) throw new Error('Invalid local port');
   root = await realpath(root);
   if (!(await stat(root)).isDirectory()) throw new Error('No site in dist/: run npm run build first');
+  let serveOcean;
   const server = createServer(async (request, response) => {
     response.setHeader('X-Content-Type-Options', 'nosniff');
     response.setHeader('Cache-Control', 'no-cache');
@@ -29,7 +30,16 @@ export async function startSiteServer({ root, port = 4174, host = '127.0.0.1' })
           pathname.split('/').some(part => part === '.' || part === '..' || part.startsWith('.'))) {
         response.writeHead(400); response.end('Invalid path'); return;
       }
-      if (pathname === '/app') { response.writeHead(308, { Location: '/app/' }); response.end(); return; }
+      if (pathname === '/app' || pathname === '/GMOC') {
+        const query = new URL(request.url, 'http://localhost').search;
+        response.writeHead(308, { Location: pathname + '/' + query }); response.end(); return;
+      }
+      if (pathname.startsWith('/app/gmoc-data/')) {
+        const { serveGmocFile } = await import('../../app/vite/gmocData.ts');
+        serveOcean ??= serveGmocFile(path.join(root, 'app/gmoc-data'), '/app/gmoc-data/');
+        serveOcean(request, response, () => { response.writeHead(404); response.end('Not found'); });
+        return;
+      }
       if (pathname.endsWith('/')) pathname += 'index.html';
       let filename = path.join(root, pathname.slice(1));
       let info;

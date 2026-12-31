@@ -37,6 +37,20 @@ const run = (root, args, quiet = false) => execFileSync('git', args, {
   cwd: root, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024, stdio: ['ignore', 'pipe', quiet ? 'pipe' : 'inherit'],
 }).trim()
 
+/** Check the complete source tree before the deploy record can commit or push.
+ * A package may distribute dist/ but supply src/ directly to this app. */
+export function checkPublishInputs(app) {
+  const pending = new Set()
+  function visit(part) {
+    if (part.dirty || part.unpushed) pending.add(part.name)
+    for (const child of part.parts ?? []) visit(child)
+  }
+  visit(app)
+  if (pending.size) {
+    throw new Error(`Public deploy stopped. Use clean checkouts of published commits for ${[...pending].join(', ')}. Local previews and --dry-run are still available.`)
+  }
+}
+
 /** gh-pages' app page, fetched from `remote`; null when nothing is published there. */
 export function publishedAppPage({ root = ROOT, remote = 'origin' } = {}) {
   run(root, ['fetch', '--no-tags', '--', remote, BRANCH])
@@ -100,7 +114,14 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   if (args.some(arg => arg !== '--force' && arg !== '--dry-run')) throw new Error('Usage: npm run deploy -- [--force] [--dry-run]')
   const dryRun = args.includes('--dry-run')
   const appRoot = path.resolve(ROOT, '../app')
-  const { rebuildReason, recordBuildInputs } = await import('../../app/vite/index.ts')
+  const { describeBuild, rebuildReason, recordBuildInputs } = await import('../../app/vite/index.ts')
+  const checkSources = () => {
+    if (dryRun) return
+    checkPublishInputs(describeBuild({
+      root: appRoot, built: '', appSource: null, bundled: null, history: 1, sourceFiles: () => ['.'],
+    }).app)
+  }
+  checkSources()
   const page = publishedAppPage()
   // What the app is built from, in its deployed-from.json, so new code in a checkout
   // it is built from is a new version of the app (FOSS Earth About's record).
@@ -113,6 +134,8 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
     console.log(`Building the Earth app: ${why}.`)
     execFileSync('npm', ['run', 'build'], { cwd: appRoot, stdio: 'inherit' })
     execFileSync('npm', ['run', 'build'], { cwd: ROOT, stdio: 'inherit' })
+    // A checkout can change during a long build.
+    checkSources()
     publishSite({ dist: path.join(ROOT, 'dist'), message: `Deploy the Earth app at ${run(appRoot, ['rev-parse', '--short', 'HEAD'])}`, dryRun })
   } else {
     console.log('gh-pages has the Earth app as it is here: keeping it, and publishing the landing page beside it.')
